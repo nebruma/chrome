@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Nebruma Dark",
   "version": "0.1.0",
-  "description": "Nebruma Dark: a space colour scheme for Chrome. Generated from @nebruma/palette v0.1.1.",
+  "description": "Nebruma Dark: a space colour scheme for Chrome. Generated from @nebruma/palette v0.1.2.",
   "icons": {
     "16": "icon.png",
     "48": "icon.png",
