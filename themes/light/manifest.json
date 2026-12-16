@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Nebruma Light",
+  "version": "0.1.0",
+  "description": "Nebruma Light: a space colour scheme for Chrome. Generated from @nebruma/palette v0.1.1.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [228, 225, 236],
+      "frame_inactive": [236, 233, 243],
+      "frame_incognito": [221, 211, 233],
+      "frame_incognito_inactive": [229, 222, 238],
+      "background_tab": [228, 225, 236],
+      "background_tab_inactive": [236, 233, 243],
+      "background_tab_incognito": [221, 211, 233],
+      "background_tab_incognito_inactive": [229, 222, 238],
+      "tab_text": [38, 33, 58],
+      "tab_background_text": [74, 69, 96],
+      "tab_background_text_inactive": [98, 92, 125],
+      "tab_background_text_incognito": [74, 69, 96],
+      "tab_background_text_incognito_inactive": [98, 92, 125],
+      "toolbar": [245, 243, 250],
+      "toolbar_text": [38, 33, 58],
+      "toolbar_button_icon": [74, 69, 96],
+      "bookmark_text": [74, 69, 96],
+      "omnibox_background": [235, 232, 243],
+      "omnibox_text": [38, 33, 58],
+      "ntp_background": [245, 243, 250],
+      "ntp_header": [245, 243, 250],
+      "ntp_text": [38, 33, 58],
+      "ntp_link": [11, 103, 166]
+    },
+    "properties": {
+      "ntp_logo_alternate": 0
+    }
+  }
+}
